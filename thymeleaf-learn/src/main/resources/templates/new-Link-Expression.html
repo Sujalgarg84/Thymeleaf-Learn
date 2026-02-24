@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"
+  xmlns:Th="http://www.Thymeleaf.org"
+>
+<head>
+    <meta charset="UTF-8">
+    <title>new-Link-Expression</title>
+</head>
+<body>
+
+<h1>My new Link Expression.</h1>
+
+<a th:href="@{/link-expression}">c</a>
+<br>
+<a th:href="@{/variable-expression}">d</a>
+<br>
+<!-- pass the parameter through the id.-->
+<p><a th:href="@{new-Link-Expression/{id}(id=${id}})}">My Link.</a></p>
+
+</body>
+</html>

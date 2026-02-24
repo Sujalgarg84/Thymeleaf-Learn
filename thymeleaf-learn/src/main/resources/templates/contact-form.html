@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org"
+>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Form</title>
+</head>
+<body>
+    <h1>Contact Form</h1>
+    <form method="post" th:action="@{/contacts}" th:object="${contact}">
+      <table border="1">
+         <tr>
+           <td>Name</td>
+           <td><input type="text" name="name" th:field="*{name}"/></td>
+         </tr>
+         <tr>
+           <td>Phone</td>
+           <td><input type="text" name="phone" th:field="*{phone}"></td>
+         </tr>
+        <tr>
+           <td>Email</td>
+           <td><input type="text" name="email" th:field="*{email}"></td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button type="submit">Add</button></td>
+        </tr>
+      </table>
+    </form>
+
+</body>
+</html>
